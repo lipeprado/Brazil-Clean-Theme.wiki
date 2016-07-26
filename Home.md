@@ -9,7 +9,6 @@
     ## ajustável para todas as linguagens.
 
     Versão Html
-    ![HTML VERSION](https://github.com/lipeprado/Brazil-Clean-Theme/blob/master/Html.jpg)
-
+    ![](https://raw.githubusercontent.com/lipeprado/Brazil-Clean-Theme/master/Html.jpg)
     Versão Css
     ![CSS VERSION](https://github.com/lipeprado/Brazil-Clean-Theme/blob/master/css.jpg)
